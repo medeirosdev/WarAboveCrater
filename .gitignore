@@ -1,0 +1,7 @@
+.godot/
+*.tmp
+/export/
+# capturas de outros jogos (só referência local, não redistribuir)
+/image*.png
+/referencias/genero/
+/image*.png.import

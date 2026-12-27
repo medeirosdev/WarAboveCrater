@@ -1,0 +1,45 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="War Above Crater"
+config/description="Simulador de batalhas voxel com PvP em rede local."
+config/version="0.1.0"
+run/main_scene="res://scenes/menu/menu.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Som="*res://scripts/audio/som.gd"
+Jogo="*res://scripts/nucleo/jogo.gd"
+Rede="*res://scripts/rede/rede.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=2
+window/stretch/mode="canvas_items"
+
+[gui]
+
+theme/custom_font="res://assets/fonts/Inter-SemiBold.otf"
+
+[physics]
+
+common/physics_ticks_per_second=60
+
+[rendering]
+
+anti_aliasing/quality/msaa_3d=2
+anti_aliasing/quality/screen_space_aa=1
+environment/defaults/default_clear_color=Color(0.05, 0.06, 0.09, 1)
+
+[shader_globals]
+
+brilho_emissao={
+"type": "float",
+"value": 0.7
+}
